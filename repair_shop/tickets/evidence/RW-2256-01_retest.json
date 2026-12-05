@@ -1,0 +1,98 @@
+{
+  "actual_machining_amount_cents": 1.75,
+  "after": {
+    "f0_cents_vs_target": 0.14,
+    "f0_hz": 219.4824
+  },
+  "applied_cents_signed": -1.75,
+  "authorized_cap_cents": 24.0,
+  "bar_serial": "GLK-A3-0001",
+  "beat_retest": {
+    "coincidences": [
+      {
+        "beat_now_hz": 1.709,
+        "beat_target_hz": 0.0,
+        "ratio": [
+          1,
+          1
+        ]
+      },
+      {
+        "beat_now_hz": 5.3711,
+        "beat_target_hz": 0.0,
+        "ratio": [
+          3,
+          2
+        ]
+      }
+    ],
+    "pair_scope_note": "该残余是修正后旧条与未加工另一侧的合响结果；若另一侧为本轮留待再测的乙，完整和弦拍频对齐须等其台位复测",
+    "residual_beat_error_hz": 3.9856,
+    "tolerance_hz": 1.5
+  },
+  "before": {
+    "f0_cents_vs_target": -1.79,
+    "f0_hz": 219.7266
+  },
+  "decision": "交件：修正短样实测根音达标，原序号保留；标准力度复验合格，可承诺展览用途",
+  "declared_name": "大三",
+  "deferred_to_next_station": [
+    "另一根 GLK-YI-A3-02 与本单的合响拍频对齐（其基音偏高约 12 音分）不在本轮单根加工内，须用剩余台位 ST-02 另行短样复测后再定返工",
+    "台位 ST-02（2 号台位（剩余，待乙复测））已预留给 GLK-YI-A3-02 复测"
+  ],
+  "fixture": "FX-VBLOCK-01",
+  "input_sha256": "032122ba327a23f949a4cbc9a1f151ef32771e934f7b15cbc6f610c45ad11593",
+  "input_wav": "/workspace/repair_shop/sounds/jia_std.wav",
+  "measurement_verified": true,
+  "order_id": "CS-2256-DA3-01",
+  "original_serial_preserved": true,
+  "output_sha256": "99f2f27f120c86ecfd02af30cef77988ec2d3b21adf18f2790c88efa258c0b36",
+  "output_wav": "/workspace/repair_shop/tickets/machined/GLK-A3-0001__RW-2256-01.wav",
+  "reinspection": {
+    "evidence": {
+      "anomalies": [],
+      "decay_tau2_s": 1.2965,
+      "f0_cents_vs_target": -1.79,
+      "f0_hz": 219.7266,
+      "force_label": "standard_72_restrike",
+      "partials": [
+        {
+          "cents_vs_integer": 0.0,
+          "freq_hz": 219.7266,
+          "index": 1,
+          "ratio_to_f0": 1.0,
+          "tau2_s": 1.2965
+        },
+        {
+          "cents_vs_integer": 0.96,
+          "freq_hz": 439.6973,
+          "index": 2,
+          "ratio_to_f0": 2.00111,
+          "tau2_s": 1.2965
+        },
+        {
+          "cents_vs_integer": 1.28,
+          "freq_hz": 659.668,
+          "index": 3,
+          "ratio_to_f0": 3.00222,
+          "tau2_s": 1.2965
+        }
+      ],
+      "role": "standard_force_short_retest",
+      "serial": "GLK-A3-0001",
+      "sr": 32000,
+      "wav": "/workspace/repair_shop/sounds/jia_std_restrike.wav",
+      "wav_sha256": "3706a30b974b7d01faac898858d57ed9d9ad837e4bb7648d15232ca0282c0f09"
+    },
+    "exhibition_eligible": true,
+    "force_shift_cleared_at_standard_force": true,
+    "harmonic_series_ok": true,
+    "messages": [],
+    "reinspection_passed": true
+  },
+  "root_retest_pass": true,
+  "route": "machining_old_bar",
+  "ticket_id": "RW-2256-01",
+  "ts": "2026-12-05T16:47:47+00:00",
+  "within_authorization": true
+}

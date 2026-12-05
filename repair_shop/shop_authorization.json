@@ -1,0 +1,56 @@
+{
+  "bench_id": "GLK-REPAIR-2256",
+  "supervisor": "修台管（加工授权人）",
+  "authorized_machining_cents": 24.0,
+  "machining_step_cents": 0.25,
+  "note": "授权加工量以音分为核算单位（与工作台 ±40 音分微调、License.max_cents_shift 同坐标系）；实体研磨去料不可回头，本台以确定性移频短样模拟加工并保留原录音证据。",
+  "fixtures": [
+    {
+      "id": "FX-VBLOCK-01",
+      "name": "标准 V 形琴条夹具（可控音分修整）",
+      "supports": ["cents_trim", "machining_simulation"],
+      "force_levels": [72, 108],
+      "available": true
+    },
+    {
+      "id": "FX-STRIKE-02",
+      "name": "定档力度击锤 + 短样复测位",
+      "supports": ["standard_force_retest", "force_condition_check"],
+      "force_levels": [72],
+      "available": true
+    }
+  ],
+  "stations": [
+    {
+      "id": "ST-01",
+      "name": "1 号台位（加工 + 短样复测）",
+      "status": "in_use",
+      "assigned_bar": "GLK-A3-0001",
+      "reserved_for": null
+    },
+    {
+      "id": "ST-02",
+      "name": "2 号台位（剩余，待乙复测）",
+      "status": "available",
+      "assigned_bar": null,
+      "reserved_for": "GLK-YI-A3-02"
+    }
+  ],
+  "replacement_parts": [
+    {
+      "serial": "RPL-A3-2026-07",
+      "name": "合规替条 A3（CuSn8 锡青铜，同规格）",
+      "material": "CuSn8 锡青铜",
+      "material_cert": "MAT-CUSN8-2026-07",
+      "midi": 57,
+      "nominal_hz": 219.5,
+      "ratio_template": {"1": 1.0, "2": 2.0, "3": 3.0, "4": 4.0},
+      "compliant_outbound": true,
+      "sample": "sounds/rpl_jia.wav",
+      "note": "按甲条已知泛音规格同模板制造；出厂标准力度层渲染短样，带材料与出库合规单证。"
+    }
+  ],
+  "replacement_eligible": true,
+  "eligible_use_cases": ["rehearsal"],
+  "max_issue": 1
+}

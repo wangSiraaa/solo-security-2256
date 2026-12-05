@@ -1,0 +1,645 @@
+
+===== 1/8 情景流水线：重建短声→设置审计→规划→甲普通返工+短样复测→替件等效→what-if→查询→handover =====
+[1/8] sounds rebuilt: 5 clips
+[2/8] shop authorization loaded; parts flow seeded
+[3/8] setting audit done for O1/O2/O3 -> repair_shop/reports/
+[4/8] plans written -> repair_shop/tickets/plan_*.json
+[5/8] ordinary rework executed: RW-2256-01 on GLK-A3-0001 amount=1.75c verified=True
+[6/8] replacement equivalence: True for ['rehearsal']
+[7/8] what-if matrix: 6 scenarios -> repair_shop/whatif/matrix.json
+[8/8] queries + handover -> deliverables/handover.json
+
+FINAL: 交件（甲 RW-2256-01 复验合格，排练+展览资格均有据）；乙留 ST-02 待再测（待补）；替条 RPL-A3-2026-07 核验为排练备选并留流转链；O3 异名同拍频单经维修入口解析到 O2 同一实测结果。
+
+===== 2/8 既有入口复测旧曲种 maj/min/aug/dim（旧默认拍频目标 0） =====
+{
+  "temperament": {
+    "name": "meantone",
+    "reference_midi": 57,
+    "reference_hz": 219.5
+  },
+  "bar_a": {
+    "f0": 219.7265625,
+    "partials": [
+      {
+        "index": 1,
+        "freq": 219.7265625,
+        "tau": 1.296503972646902
+      },
+      {
+        "index": 2,
+        "freq": 439.697265625,
+        "tau": 1.296503972646902
+      },
+      {
+        "index": 3,
+        "freq": 659.66796875,
+        "tau": 1.296503972646902
+      }
+    ]
+  },
+  "bar_b": {
+    "f0": 221.19140625,
+    "partials": [
+      {
+        "index": 1,
+        "freq": 221.19140625,
+        "tau": 0.748027538508367
+      },
+      {
+        "index": 2,
+        "freq": 443.359375,
+        "tau": 0.748027538508367
+      },
+      {
+        "index": 3,
+        "freq": 664.306640625,
+        "tau": 0.748027538508367
+      }
+    ]
+  },
+  "comparison": {
+    "f0_a": 219.7265625,
+    "f0_b": 221.19140625,
+    "f0_delta_cents": 11.503258595037519,
+    "partials": [
+      {
+        "index": 1,
+        "freq_a": 219.7265625,
+        "freq_b": 221.19140625,
+        "delta_cents": 11.503258595037519,
+        "amp_ratio": 0.45574518971516037
+      },
+      {
+        "index": 2,
+        "freq_a": 439.697265625,
+        "freq_b": 443.359375,
+        "delta_cents": 14.359225661566768,
+        "amp_ratio": 0.7058546336245336
+      },
+      {
+        "index": 3,
+        "freq_a": 659.66796875,
+        "freq_b": 664.306640625,
+        "delta_cents": 12.131138308793014,
+        "amp_ratio": 0.7321222460921613
+      }
+    ],
+    "decay": {
+      "tau1_a": 0.20001687606595844,
+      "tau1_b": 0.10340677755001774,
+      "tau2_a": 1.296503972646902,
+      "tau2_b": 0.748027538508367
+    }
+  },
+  "verdicts": [
+    {
+      "chord": {
+        "root": 57,
+        "root_name": "A3",
+        "shape": "maj",
+        "tones": [
+          57,
+          61,
+          64
+        ],
+        "tone_names": [
+          "A3",
+          "C#4",
+          "E4"
+        ]
+      },
+      "achievable": true,
+      "tune_a_cents": -26.0,
+      "tune_b_cents": -40.0,
+      "which_to_retune": [
+        "bar_A",
+        "bar_B"
+      ],
+      "residual_beat_error_hz": 0.22081246355995618,
+      "coincidences": [
+        {
+          "bar_a_partial": 1,
+          "bar_b_partial": 1,
+          "ratio": [
+            1,
+            1
+          ],
+          "beat_now_hz": 1.46484375,
+          "beat_target_hz": 0.0,
+          "error_hz": 1.46484375
+        },
+        {
+          "bar_a_partial": 3,
+          "bar_b_partial": 2,
+          "ratio": [
+            3,
+            2
+          ],
+          "beat_now_hz": 5.37109375,
+          "beat_target_hz": 0.0,
+          "error_hz": 5.37109375
+        }
+      ],
+      "notes": [
+        "所需微调达到机械极限，建议回厂重调或换条"
+      ]
+    },
+    {
+      "chord": {
+        "root": 57,
+        "root_name": "A3",
+        "shape": "min",
+        "tones": [
+          57,
+          60,
+          64
+        ],
+        "tone_names": [
+          "A3",
+          "C4",
+          "E4"
+        ]
+      },
+      "achievable": true,
+      "tune_a_cents": -26.0,
+      "tune_b_cents": -40.0,
+      "which_to_retune": [
+        "bar_A",
+        "bar_B"
+      ],
+      "residual_beat_error_hz": 0.22081246355995618,
+      "coincidences": [
+        {
+          "bar_a_partial": 1,
+          "bar_b_partial": 1,
+          "ratio": [
+            1,
+            1
+          ],
+          "beat_now_hz": 1.46484375,
+          "beat_target_hz": 0.0,
+          "error_hz": 1.46484375
+        },
+        {
+          "bar_a_partial": 3,
+          "bar_b_partial": 2,
+          "ratio": [
+            3,
+            2
+          ],
+          "beat_now_hz": 5.37109375,
+          "beat_target_hz": 0.0,
+          "error_hz": 5.37109375
+        }
+      ],
+      "notes": [
+        "所需微调达到机械极限，建议回厂重调或换条"
+      ]
+    },
+    {
+      "chord": {
+        "root": 57,
+        "root_name": "A3",
+        "shape": "aug",
+        "tones": [
+          57,
+          61,
+          65
+        ],
+        "tone_names": [
+          "A3",
+          "C#4",
+          "F4"
+        ]
+      },
+      "achievable": true,
+      "tune_a_cents": -28.5,
+      "tune_b_cents": -40.0,
+      "which_to_retune": [
+        "bar_A",
+        "bar_B"
+      ],
+      "residual_beat_error_hz": 0.0004068254510229963,
+      "coincidences": [
+        {
+          "bar_a_partial": 1,
+          "bar_b_partial": 1,
+          "ratio": [
+            1,
+            1
+          ],
+          "beat_now_hz": 1.46484375,
+          "beat_target_hz": 0.0,
+          "error_hz": 1.46484375
+        }
+      ],
+      "notes": [
+        "所需微调达到机械极限，建议回厂重调或换条"
+      ]
+    },
+    {
+      "chord": {
+        "root": 57,
+        "root_name": "A3",
+        "shape": "dim",
+        "tones": [
+          57,
+          60,
+          63
+        ],
+        "tone_names": [
+          "A3",
+          "C4",
+          "D#4"
+        ]
+      },
+      "achievable": true,
+      "tune_a_cents": -28.5,
+      "tune_b_cents": -40.0,
+      "which_to_retune": [
+        "bar_A",
+        "bar_B"
+      ],
+      "residual_beat_error_hz": 0.0004068254510229963,
+      "coincidences": [
+        {
+          "bar_a_partial": 1,
+          "bar_b_partial": 1,
+          "ratio": [
+            1,
+            1
+          ],
+          "beat_now_hz": 1.46484375,
+          "beat_target_hz": 0.0,
+          "error_hz": 1.46484375
+        }
+      ],
+      "notes": [
+        "所需微调达到机械极限，建议回厂重调或换条"
+      ]
+    }
+  ]
+}
+legacy report: repair_shop/legacy_entry/report.json; accompaniment wavs: 4
+
+===== 3/8 正常维修入口查询：新附异名同拍频单 CS-2256-DA3-03（应解析到 O2 同设置并归集甲加工量/RPL 流转） =====
+{
+  "entry": "glock.repair.query_order_entry",
+  "resolved_order_id": "CS-2256-DA3-03",
+  "resolved_name": "A3大三·异名同拍频复核单",
+  "alias": {
+    "alias_of": "CS-2256-DA3-02",
+    "same_root_temperament_beat_sounds": true,
+    "label_differs_only": true
+  },
+  "audit_consumed": {
+    "chord_root_midi": 57,
+    "chord_root_name": "A3",
+    "shape": "maj",
+    "tone_names": [
+      "A3",
+      "C#4",
+      "E4"
+    ],
+    "temperament": {
+      "name": "equal",
+      "reference_midi": 57,
+      "reference_hz": 219.5
+    },
+    "root_target_hz": 219.5,
+    "beat_targets_actually_used": {
+      "1:1": 0.0,
+      "3:2": 0.9
+    }
+  },
+  "recommended_route": "machining_old_bar",
+  "plan_old_bar": {
+    "route": "machining_old_bar",
+    "ticket_kind": "ordinary_rework",
+    "bar_serial": "GLK-A3-0001",
+    "sound": "/workspace/repair_shop/sounds/jia_std.wav",
+    "root_target_hz": 219.5,
+    "measured_f0_hz": 219.7266,
+    "root_trim_cents_signed": -1.75,
+    "quota_cents": 1.75,
+    "cap_cents": 24.0,
+    "within_authorization": true,
+    "fixture": "FX-VBLOCK-01",
+    "beat_aligned_plan": {
+      "side": "a",
+      "adjust_cents": -2.0,
+      "quota_cents": 2.0,
+      "cap_cents": 24.0,
+      "residual_beat_error_hz": 0.1741,
+      "coincidences": [
+        {
+          "ratio": [
+            1,
+            1
+          ],
+          "beat_now_hz": 0.4883,
+          "beat_target_hz": 0.0
+        },
+        {
+          "ratio": [
+            3,
+            2
+          ],
+          "beat_now_hz": 1.5869,
+          "beat_target_hz": 0.9
+        }
+      ]
+    },
+    "requires_short_sample_retest": true,
+    "supports_use": [
+      "rehearsal",
+      "exhibition"
+    ]
+  },
+  "machining_query": {
+    "scope_order_ids": [
+      "CS-2256-DA3-02",
+      "CS-2256-DA3-03"
+    ],
+    "scope_serials": [
+      "GLK-A3-0001",
+      "RPL-A3-2026-07"
+    ],
+    "records": 1,
+    "total_actual_machining_cents": 1.75,
+    "tickets": [
+      "RW-2256-01"
+    ],
+    "latest": {
+      "actual_machining_amount_cents": 1.75,
+      "applied_cents_signed": -1.75,
+      "authorized_cap_cents": 24.0,
+      "bar_serial": "GLK-A3-0001",
+      "decision": "交件：修正短样实测根音达标，原序号保留；标准力度复验合格，可承诺展览用途",
+      "declared_name": "大三",
+      "event": "machining_executed",
+      "input_sha256": "032122ba327a23f949a4cbc9a1f151ef32771e934f7b15cbc6f610c45ad11593",
+      "measurement_verified": true,
+      "order_id": "CS-2256-DA3-01",
+      "output_sha256": "99f2f27f120c86ecfd02af30cef77988ec2d3b21adf18f2790c88efa258c0b36",
+      "output_wav": "/workspace/repair_shop/tickets/machined/GLK-A3-0001__RW-2256-01.wav",
+      "residual_beat_error_hz": 3.985553641922487,
+      "root_retest_pass": true,
+      "ticket_id": "RW-2256-01",
+      "ts": "2026-12-05T16:47:47+00:00"
+    }
+  },
+  "flow_query": {
+    "scope_order_ids": [
+      "CS-2256-DA3-02",
+      "CS-2256-DA3-03"
+    ],
+    "scope_serials": [
+      "GLK-A3-0001",
+      "RPL-A3-2026-07"
+    ],
+    "events": 4,
+    "chain": [
+      "inbound_inspected",
+      "candidate_listed",
+      "equivalence_checked",
+      "standby_reserved_rehearsal"
+    ],
+    "records": [
+      {
+        "compliant_outbound": true,
+        "event": "inbound_inspected",
+        "material": "CuSn8 锡青铜",
+        "material_cert": "MAT-CUSN8-2026-07",
+        "note": "批次入库复验：材料单证、尺寸、A3 基频抽检合格，登记为合规出库候选",
+        "part_serial": "RPL-A3-2026-07",
+        "serial": "RPL-A3-2026-07",
+        "ts": "2026-11-28T09:12:00+08:00"
+      },
+      {
+        "eligible_use_cases": [
+          "rehearsal"
+        ],
+        "event": "candidate_listed",
+        "material": "CuSn8 锡青铜",
+        "max_issue": 1,
+        "note": "修台管授权可领替件目录：早排练两种物品皆可时可领；展览不适用",
+        "part_serial": "RPL-A3-2026-07",
+        "serial": "RPL-A3-2026-07",
+        "ts": "2026-12-01T10:30:00+08:00"
+      },
+      {
+        "equivalent_for": [
+          "rehearsal"
+        ],
+        "equivalent_use": true,
+        "event": "equivalence_checked",
+        "material": "CuSn8 锡青铜",
+        "order_id": "CS-2256-DA3-02",
+        "out_file": "/workspace/repair_shop/evaluations/equivalence_RPL-A3-2026-07.json",
+        "serial": "RPL-A3-2026-07",
+        "ts": "2026-12-05T16:47:49+00:00"
+      },
+      {
+        "decision": "等效核验通过，列为早排练并列备用；本回合不与甲同时批准为两件交件",
+        "event": "standby_reserved_rehearsal",
+        "exhibition_allowed": false,
+        "order_id": "CS-2256-DA3-02",
+        "part_serial": "RPL-A3-2026-07",
+        "serial": "RPL-A3-2026-07",
+        "ts": "2026-12-05T16:47:49+00:00"
+      }
+    ]
+  },
+  "legacy_default": false
+}
+
+===== 4/8 正常维修入口查询：按单号查真加工量 CS-2256-DA3-01 =====
+{
+  "query": "machining",
+  "order_id": "CS-2256-DA3-01",
+  "serial": null,
+  "records": [
+    {
+      "actual_machining_amount_cents": 1.75,
+      "applied_cents_signed": -1.75,
+      "authorized_cap_cents": 24.0,
+      "bar_serial": "GLK-A3-0001",
+      "decision": "交件：修正短样实测根音达标，原序号保留；标准力度复验合格，可承诺展览用途",
+      "declared_name": "大三",
+      "event": "machining_executed",
+      "input_sha256": "032122ba327a23f949a4cbc9a1f151ef32771e934f7b15cbc6f610c45ad11593",
+      "measurement_verified": true,
+      "order_id": "CS-2256-DA3-01",
+      "output_sha256": "99f2f27f120c86ecfd02af30cef77988ec2d3b21adf18f2790c88efa258c0b36",
+      "output_wav": "/workspace/repair_shop/tickets/machined/GLK-A3-0001__RW-2256-01.wav",
+      "residual_beat_error_hz": 3.985553641922487,
+      "root_retest_pass": true,
+      "ticket_id": "RW-2256-01",
+      "ts": "2026-12-05T16:47:47+00:00"
+    }
+  ],
+  "total_actual_machining_cents": 1.75,
+  "latest": {
+    "actual_machining_amount_cents": 1.75,
+    "applied_cents_signed": -1.75,
+    "authorized_cap_cents": 24.0,
+    "bar_serial": "GLK-A3-0001",
+    "decision": "交件：修正短样实测根音达标，原序号保留；标准力度复验合格，可承诺展览用途",
+    "declared_name": "大三",
+    "event": "machining_executed",
+    "input_sha256": "032122ba327a23f949a4cbc9a1f151ef32771e934f7b15cbc6f610c45ad11593",
+    "measurement_verified": true,
+    "order_id": "CS-2256-DA3-01",
+    "output_sha256": "99f2f27f120c86ecfd02af30cef77988ec2d3b21adf18f2790c88efa258c0b36",
+    "output_wav": "/workspace/repair_shop/tickets/machined/GLK-A3-0001__RW-2256-01.wav",
+    "residual_beat_error_hz": 3.985553641922487,
+    "root_retest_pass": true,
+    "ticket_id": "RW-2256-01",
+    "ts": "2026-12-05T16:47:47+00:00"
+  }
+}
+
+===== 5/8 正常维修入口查询：按原序号查甲条真加工量 GLK-A3-0001 =====
+{
+  "query": "machining",
+  "order_id": null,
+  "serial": "GLK-A3-0001",
+  "records": [
+    {
+      "actual_machining_amount_cents": 1.75,
+      "applied_cents_signed": -1.75,
+      "authorized_cap_cents": 24.0,
+      "bar_serial": "GLK-A3-0001",
+      "decision": "交件：修正短样实测根音达标，原序号保留；标准力度复验合格，可承诺展览用途",
+      "declared_name": "大三",
+      "event": "machining_executed",
+      "input_sha256": "032122ba327a23f949a4cbc9a1f151ef32771e934f7b15cbc6f610c45ad11593",
+      "measurement_verified": true,
+      "order_id": "CS-2256-DA3-01",
+      "output_sha256": "99f2f27f120c86ecfd02af30cef77988ec2d3b21adf18f2790c88efa258c0b36",
+      "output_wav": "/workspace/repair_shop/tickets/machined/GLK-A3-0001__RW-2256-01.wav",
+      "residual_beat_error_hz": 3.985553641922487,
+      "root_retest_pass": true,
+      "ticket_id": "RW-2256-01",
+      "ts": "2026-12-05T16:47:47+00:00"
+    }
+  ],
+  "total_actual_machining_cents": 1.75,
+  "latest": {
+    "actual_machining_amount_cents": 1.75,
+    "applied_cents_signed": -1.75,
+    "authorized_cap_cents": 24.0,
+    "bar_serial": "GLK-A3-0001",
+    "decision": "交件：修正短样实测根音达标，原序号保留；标准力度复验合格，可承诺展览用途",
+    "declared_name": "大三",
+    "event": "machining_executed",
+    "input_sha256": "032122ba327a23f949a4cbc9a1f151ef32771e934f7b15cbc6f610c45ad11593",
+    "measurement_verified": true,
+    "order_id": "CS-2256-DA3-01",
+    "output_sha256": "99f2f27f120c86ecfd02af30cef77988ec2d3b21adf18f2790c88efa258c0b36",
+    "output_wav": "/workspace/repair_shop/tickets/machined/GLK-A3-0001__RW-2256-01.wav",
+    "residual_beat_error_hz": 3.985553641922487,
+    "root_retest_pass": true,
+    "ticket_id": "RW-2256-01",
+    "ts": "2026-12-05T16:47:47+00:00"
+  }
+}
+
+===== 6/8 正常维修入口查询：按替件序号查流转 RPL-A3-2026-07 =====
+{
+  "query": "parts_flow",
+  "order_id": null,
+  "serial": "RPL-A3-2026-07",
+  "events": [
+    {
+      "compliant_outbound": true,
+      "event": "inbound_inspected",
+      "material": "CuSn8 锡青铜",
+      "material_cert": "MAT-CUSN8-2026-07",
+      "note": "批次入库复验：材料单证、尺寸、A3 基频抽检合格，登记为合规出库候选",
+      "part_serial": "RPL-A3-2026-07",
+      "serial": "RPL-A3-2026-07",
+      "ts": "2026-11-28T09:12:00+08:00"
+    },
+    {
+      "eligible_use_cases": [
+        "rehearsal"
+      ],
+      "event": "candidate_listed",
+      "material": "CuSn8 锡青铜",
+      "max_issue": 1,
+      "note": "修台管授权可领替件目录：早排练两种物品皆可时可领；展览不适用",
+      "part_serial": "RPL-A3-2026-07",
+      "serial": "RPL-A3-2026-07",
+      "ts": "2026-12-01T10:30:00+08:00"
+    },
+    {
+      "equivalent_for": [
+        "rehearsal"
+      ],
+      "equivalent_use": true,
+      "event": "equivalence_checked",
+      "material": "CuSn8 锡青铜",
+      "order_id": "CS-2256-DA3-02",
+      "out_file": "/workspace/repair_shop/evaluations/equivalence_RPL-A3-2026-07.json",
+      "serial": "RPL-A3-2026-07",
+      "ts": "2026-12-05T16:47:49+00:00"
+    },
+    {
+      "decision": "等效核验通过，列为早排练并列备用；本回合不与甲同时批准为两件交件",
+      "event": "standby_reserved_rehearsal",
+      "exhibition_allowed": false,
+      "order_id": "CS-2256-DA3-02",
+      "part_serial": "RPL-A3-2026-07",
+      "serial": "RPL-A3-2026-07",
+      "ts": "2026-12-05T16:47:49+00:00"
+    }
+  ],
+  "chain": [
+    "inbound_inspected",
+    "candidate_listed",
+    "equivalence_checked",
+    "standby_reserved_rehearsal"
+  ]
+}
+
+===== 7/8 同名歧义防护：按名称“大三”查询应被拒绝并列出 O1/O2 =====
+{"ok": false, "error_type": "ValueError", "error": "测单名 '大三' 对应多份测单 ['CS-2256-DA3-01', 'CS-2256-DA3-02']：标签不足以定单，请用 order_id 查询，或用异名同拍频复核单（alias_of）解析"}
+（同名查询如预期返回非零与结构化错误）
+
+===== 8/8 全量单元测试（原 19 + 维修情景 7） =====
+test_01_bank_contains_bodies_and_retained_tails (test_bank_license.FactoryBankTests.test_01_bank_contains_bodies_and_retained_tails) ... ok
+test_02_two_factories_differ_only_on_retained_notes (test_bank_license.FactoryBankTests.test_02_two_factories_differ_only_on_retained_notes) ... ok
+test_03_loaned_materials_expose_only_whitelist (test_bank_license.FactoryBankTests.test_03_loaned_materials_expose_only_whitelist) ... ok
+test_04_unauthorized_read_is_denied (test_bank_license.FactoryBankTests.test_04_unauthorized_read_is_denied) ... ok
+test_01_two_factories_produce_identical_loan_package (test_export.ExportRouteATests.test_01_two_factories_produce_identical_loan_package) ... ok
+test_02_only_authorized_operations_present (test_export.ExportRouteATests.test_02_only_authorized_operations_present) ... ok
+test_03_revoke_boundary_layer_swaps_only_nearby_transition (test_export.ExportRouteATests.test_03_revoke_boundary_layer_swaps_only_nearby_transition) ... ok
+test_04_selectable_chords_stay_inside_license (test_export.ExportRouteATests.test_04_selectable_chords_stay_inside_license) ... ok
+test_05_route_b_segments_and_cents_limit (test_export.ExportRouteBTests.test_05_route_b_segments_and_cents_limit) ... ok
+test_06_route_b_also_lists_only_authorized_chords (test_export.ExportRouteBTests.test_06_route_b_also_lists_only_authorized_chords) ... ok
+test_01_audit_uses_actual_entered_settings_not_label (test_repair_scenario.RepairScenarioTests.test_01_audit_uses_actual_entered_settings_not_label) ... ok
+test_02_target_only_change_maps_to_different_correction (test_repair_scenario.RepairScenarioTests.test_02_target_only_change_maps_to_different_correction) ... ok
+test_03_movable_cap_and_eligibility_change_completable_route (test_repair_scenario.RepairScenarioTests.test_03_movable_cap_and_eligibility_change_completable_route) ... ok
+test_04_machining_execution_retest_and_ledger (test_repair_scenario.RepairScenarioTests.test_04_machining_execution_retest_and_ledger) ... ok
+test_05_replacement_equivalence_supports_rehearsal_only (test_repair_scenario.RepairScenarioTests.test_05_replacement_equivalence_supports_rehearsal_only) ... ok
+test_06_alias_same_beat_resolves_and_same_name_is_ambiguous (test_repair_scenario.RepairScenarioTests.test_06_alias_same_beat_resolves_and_same_name_is_ambiguous) ... ok
+test_07_legacy_chords_still_default_to_zero_beat_and_cli_works (test_repair_scenario.RepairScenarioTests.test_07_legacy_chords_still_default_to_zero_beat_and_cli_works) ... ok
+test_full_story (test_scenario.EndToEndScenarioTests.test_full_story) ... ok
+test_route_b_out_of_range_requires_factory (test_scenario.EndToEndScenarioTests.test_route_b_out_of_range_requires_factory) ... ok
+test_01_f0_and_partials_measured (test_workbench.AnalysisTests.test_01_f0_and_partials_measured) ... ok
+test_02_swap_changes_second_partial_only (test_workbench.AnalysisTests.test_02_swap_changes_second_partial_only) ... ok
+test_03_verdicts_cover_all_test_chords (test_workbench.WorkbenchTests.test_03_verdicts_cover_all_test_chords) ... ok
+test_04_judgment_points_to_retune_and_synthesizes_accompaniment (test_workbench.WorkbenchTests.test_04_judgment_points_to_retune_and_synthesizes_accompaniment) ... ok
+test_05_reader_beats_corroborate_workbench (test_workbench.WorkbenchTests.test_05_reader_beats_corroborate_workbench) ... ok
+test_06_swap_changes_only_related_chords (test_workbench.WorkbenchTests.test_06_swap_changes_only_related_chords) ... ok
+test_07_run_workbench_report_is_serializable (test_workbench.WorkbenchTests.test_07_run_workbench_report_is_serializable) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 29.010s
+
+OK
+
+ALL DONE. 交件摘要：deliverables/handover.json；日志：repair_shop/CLI_TRANSCRIPT.log

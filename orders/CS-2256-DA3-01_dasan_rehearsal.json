@@ -1,0 +1,17 @@
+{
+  "order_id": "CS-2256-DA3-01",
+  "name": "大三",
+  "title": "早排练课·大三合成测单（甲旧条 / 乙另根）",
+  "received_from": "培训室早排练课",
+  "chord": {"root": 57, "shape": "maj"},
+  "temperament": {"name": "meantone", "reference_midi": 57, "reference_hz": 219.5},
+  "sounds": {
+    "a": "../repair_shop/sounds/jia_std.wav",
+    "b": "../repair_shop/sounds/yi.wav"
+  },
+  "serials": {"a": "GLK-A3-0001", "b": "GLK-YI-A3-02"},
+  "beat_targets": {"maj": {"1:1": 0.0, "3:2": 0.0}},
+  "use_case": "rehearsal",
+  "purpose": "两份同名“大三”测单之一：根音 A3=219.5（中庸全音律参考），重合对目标拍频为 0（纯律式 exact）。本轮先给旧条甲办普通返工；乙偏高约 12 音分，留 ST-02 再测。",
+  "reinspection_sound": "../repair_shop/sounds/jia_std_restrike.wav"
+}

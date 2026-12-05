@@ -1,0 +1,115 @@
+{
+  "clips": [
+    {
+      "file": "sounds/jia_std.wav",
+      "note": "与 tests/helpers._render_bars 的 barA 同参数同种子（字节可复现）",
+      "params": {
+        "cents": 0.0,
+        "decay_scale": 1.15,
+        "duration_s": 2.2,
+        "freq_hz": 220.0,
+        "midi": 57,
+        "ratio_override": {
+          "1": 1.0,
+          "2": 2.0,
+          "3": 3.0,
+          "4": 4.0
+        },
+        "seed": 991,
+        "sr": 32000,
+        "velocity": 72
+      },
+      "role": "甲/旧条/标准力度原始短声",
+      "serial": "GLK-A3-0001"
+    },
+    {
+      "file": "sounds/jia_force_hard.wav",
+      "note": "同一根甲在力度 108 条件下的一次录音，第二泛音按 2.06 模板偏移",
+      "params": {
+        "cents": 0.0,
+        "decay_scale": 1.15,
+        "duration_s": 2.2,
+        "freq_hz": 220.0,
+        "midi": 57,
+        "ratio_override": {
+          "1": 1.0,
+          "2": 2.06,
+          "3": 3.0,
+          "4": 4.0
+        },
+        "seed": 992,
+        "sr": 32000,
+        "velocity": 108
+      },
+      "role": "甲/换敲击力度后异常观察",
+      "serial": "GLK-A3-0001"
+    },
+    {
+      "file": "sounds/jia_std_restrike.wav",
+      "note": "返工决策前的短样复测：回到标准力度，新敲击种子",
+      "params": {
+        "cents": 0.0,
+        "decay_scale": 1.15,
+        "duration_s": 2.2,
+        "freq_hz": 220.0,
+        "midi": 57,
+        "ratio_override": {
+          "1": 1.0,
+          "2": 2.0,
+          "3": 3.0,
+          "4": 4.0
+        },
+        "seed": 993,
+        "sr": 32000,
+        "velocity": 72
+      },
+      "role": "甲/标准力度短样复测",
+      "serial": "GLK-A3-0001"
+    },
+    {
+      "file": "sounds/yi.wav",
+      "note": "与 tests/helpers 的 barB 同参数同种子",
+      "params": {
+        "cents": 0.0,
+        "decay_scale": 0.8,
+        "duration_s": 2.0,
+        "freq_hz": 221.53022101247817,
+        "midi": 57,
+        "ratio_override": {
+          "1": 1.0,
+          "2": 2.0,
+          "3": 3.0
+        },
+        "seed": 417,
+        "sr": 32000,
+        "velocity": 108
+      },
+      "role": "乙/另根琴条（留 ST-02 再测）",
+      "serial": "GLK-YI-A3-02"
+    },
+    {
+      "file": "sounds/rpl_jia.wav",
+      "note": "CuSn8 锡青铜批次 MAT-CUSN8-2026-07，按 A3=219.5 与甲同泛音模板",
+      "params": {
+        "cents": 0.0,
+        "decay_scale": 1.0,
+        "duration_s": 2.0,
+        "freq_hz": 219.5,
+        "midi": 57,
+        "ratio_override": {
+          "1": 1.0,
+          "2": 2.0,
+          "3": 3.0,
+          "4": 4.0
+        },
+        "seed": 20260701,
+        "sr": 32000,
+        "velocity": 96
+      },
+      "role": "合规替条/已知材料同规格候选",
+      "serial": "RPL-A3-2026-07"
+    }
+  ],
+  "kind": "repair_scenario_sounds",
+  "sr": 32000
+}

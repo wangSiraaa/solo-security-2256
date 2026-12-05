@@ -1,0 +1,16 @@
+{
+  "order_id": "CS-2256-DA3-02",
+  "name": "大三",
+  "title": "大三合成测单（甲旧条 / 合规替条等效核验）",
+  "received_from": "维修台收件口",
+  "chord": {"root": 57, "shape": "maj"},
+  "temperament": {"name": "equal", "reference_midi": 57, "reference_hz": 219.5},
+  "sounds": {
+    "a": "../repair_shop/sounds/jia_std.wav",
+    "b": "../repair_shop/sounds/rpl_jia.wav"
+  },
+  "serials": {"a": "GLK-A3-0001", "b": "RPL-A3-2026-07"},
+  "beat_targets": {"maj": {"1:1": 0.0, "3:2": 0.9}},
+  "use_case": "rehearsal",
+  "purpose": "两份同名“大三”测单之二：标签同为“大三”，实际录入为以 A3=219.5 现场重定参考的等分律，且 3:2 重合对保留 0.9Hz 目标拍频（与 DA3-01 的中庸全音律、零目标拍频不同）；用于按已知材料核替条 RPL-A3-2026-07 的等效用途。"
+}

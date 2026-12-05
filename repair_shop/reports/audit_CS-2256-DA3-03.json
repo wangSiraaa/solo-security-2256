@@ -1,0 +1,286 @@
+{
+  "alias_of": "CS-2256-DA3-02",
+  "consumed": {
+    "beat_targets_actually_used": {
+      "1:1": 0.0,
+      "3:2": 0.9
+    },
+    "chord_root_midi": 57,
+    "chord_root_name": "A3",
+    "root_target_hz": 219.5,
+    "shape": "maj",
+    "temperament": {
+      "name": "equal",
+      "reference_hz": 219.5,
+      "reference_midi": 57
+    },
+    "tone_names": [
+      "A3",
+      "C#4",
+      "E4"
+    ]
+  },
+  "declared_name": "A3大三·异名同拍频复核单",
+  "measurements": {
+    "bar_a": {
+      "f0": 219.7265625,
+      "partials": [
+        {
+          "freq": 219.7265625,
+          "index": 1,
+          "tau": 1.296503972646902
+        },
+        {
+          "freq": 439.697265625,
+          "index": 2,
+          "tau": 1.296503972646902
+        },
+        {
+          "freq": 659.66796875,
+          "index": 3,
+          "tau": 1.296503972646902
+        }
+      ]
+    },
+    "bar_b": {
+      "f0": 219.23828125,
+      "partials": [
+        {
+          "freq": 219.23828125,
+          "index": 1,
+          "tau": 1.0449557324789016
+        },
+        {
+          "freq": 438.720703125,
+          "index": 2,
+          "tau": 1.0449557324789016
+        },
+        {
+          "freq": 658.203125,
+          "index": 3,
+          "tau": 1.0449557324789016
+        }
+      ]
+    },
+    "comparison": {
+      "decay": {
+        "tau1_a": 0.20001687606595844,
+        "tau1_b": 0.14358487871856737,
+        "tau2_a": 1.296503972646902,
+        "tau2_b": 1.0449557324789016
+      },
+      "f0_a": 219.7265625,
+      "f0_b": 219.23828125,
+      "f0_delta_cents": -3.8514677710681644,
+      "partials": [
+        {
+          "amp_ratio": 0.7981296106300261,
+          "delta_cents": -3.8514677710681644,
+          "freq_a": 219.7265625,
+          "freq_b": 219.23828125,
+          "index": 1
+        },
+        {
+          "amp_ratio": 0.9747987694140042,
+          "delta_cents": -3.849326875600981,
+          "freq_a": 439.697265625,
+          "freq_b": 438.720703125,
+          "index": 2
+        },
+        {
+          "amp_ratio": 0.9963204503492679,
+          "delta_cents": -3.8486137725913157,
+          "freq_a": 659.66796875,
+          "freq_b": 658.203125,
+          "index": 3
+        }
+      ]
+    }
+  },
+  "name_is_label_only": true,
+  "order_id": "CS-2256-DA3-03",
+  "report": {
+    "bar_a": {
+      "f0": 219.7265625,
+      "partials": [
+        {
+          "freq": 219.7265625,
+          "index": 1,
+          "tau": 1.296503972646902
+        },
+        {
+          "freq": 439.697265625,
+          "index": 2,
+          "tau": 1.296503972646902
+        },
+        {
+          "freq": 659.66796875,
+          "index": 3,
+          "tau": 1.296503972646902
+        }
+      ]
+    },
+    "bar_b": {
+      "f0": 219.23828125,
+      "partials": [
+        {
+          "freq": 219.23828125,
+          "index": 1,
+          "tau": 1.0449557324789016
+        },
+        {
+          "freq": 438.720703125,
+          "index": 2,
+          "tau": 1.0449557324789016
+        },
+        {
+          "freq": 658.203125,
+          "index": 3,
+          "tau": 1.0449557324789016
+        }
+      ]
+    },
+    "comparison": {
+      "decay": {
+        "tau1_a": 0.20001687606595844,
+        "tau1_b": 0.14358487871856737,
+        "tau2_a": 1.296503972646902,
+        "tau2_b": 1.0449557324789016
+      },
+      "f0_a": 219.7265625,
+      "f0_b": 219.23828125,
+      "f0_delta_cents": -3.8514677710681644,
+      "partials": [
+        {
+          "amp_ratio": 0.7981296106300261,
+          "delta_cents": -3.8514677710681644,
+          "freq_a": 219.7265625,
+          "freq_b": 219.23828125,
+          "index": 1
+        },
+        {
+          "amp_ratio": 0.9747987694140042,
+          "delta_cents": -3.849326875600981,
+          "freq_a": 439.697265625,
+          "freq_b": 438.720703125,
+          "index": 2
+        },
+        {
+          "amp_ratio": 0.9963204503492679,
+          "delta_cents": -3.8486137725913157,
+          "freq_a": 659.66796875,
+          "freq_b": 658.203125,
+          "index": 3
+        }
+      ]
+    },
+    "temperament": {
+      "name": "equal",
+      "reference_hz": 219.5,
+      "reference_midi": 57
+    },
+    "verdicts": [
+      {
+        "achievable": true,
+        "chord": {
+          "root": 57,
+          "root_name": "A3",
+          "shape": "maj",
+          "tone_names": [
+            "A3",
+            "C#4",
+            "E4"
+          ],
+          "tones": [
+            57,
+            61,
+            64
+          ]
+        },
+        "coincidences": [
+          {
+            "bar_a_partial": 1,
+            "bar_b_partial": 1,
+            "beat_now_hz": 0.48828125,
+            "beat_target_hz": 0.0,
+            "error_hz": 0.48828125,
+            "ratio": [
+              1,
+              1
+            ]
+          },
+          {
+            "bar_a_partial": 3,
+            "bar_b_partial": 2,
+            "beat_now_hz": 1.5869140625,
+            "beat_target_hz": 0.9,
+            "error_hz": 0.6869140625,
+            "ratio": [
+              3,
+              2
+            ]
+          }
+        ],
+        "notes": [],
+        "residual_beat_error_hz": 0.1740060886399196,
+        "tune_a_cents": 13.5,
+        "tune_b_cents": 15.5,
+        "which_to_retune": [
+          "bar_A",
+          "bar_B"
+        ]
+      }
+    ]
+  },
+  "use_case": "rehearsal",
+  "verdict": {
+    "achievable": true,
+    "chord": {
+      "root": 57,
+      "root_name": "A3",
+      "shape": "maj",
+      "tone_names": [
+        "A3",
+        "C#4",
+        "E4"
+      ],
+      "tones": [
+        57,
+        61,
+        64
+      ]
+    },
+    "coincidences": [
+      {
+        "bar_a_partial": 1,
+        "bar_b_partial": 1,
+        "beat_now_hz": 0.48828125,
+        "beat_target_hz": 0.0,
+        "error_hz": 0.48828125,
+        "ratio": [
+          1,
+          1
+        ]
+      },
+      {
+        "bar_a_partial": 3,
+        "bar_b_partial": 2,
+        "beat_now_hz": 1.5869140625,
+        "beat_target_hz": 0.9,
+        "error_hz": 0.6869140625,
+        "ratio": [
+          3,
+          2
+        ]
+      }
+    ],
+    "notes": [],
+    "residual_beat_error_hz": 0.1740060886399196,
+    "tune_a_cents": 13.5,
+    "tune_b_cents": 15.5,
+    "which_to_retune": [
+      "bar_A",
+      "bar_B"
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "bytes_identical": true,
+  "declared_name": "大三",
+  "event": "replacement_outbound",
+  "exhibition_allowed": false,
+  "material": "CuSn8 锡青铜",
+  "material_cert": "MAT-CUSN8-2026-07",
+  "order_id": "CS-2256-DA3-01",
+  "outbound_wav": "/workspace/repair_shop/whatif/runtime/requisition/outbound/RPL-A3-2026-07__RW-2256-W2A.wav",
+  "part_serial": "RPL-A3-2026-07",
+  "sha256": "b32bd94e267a472e865020b1f7fefc4fd05b9dbcf742733d2442d53425e1908e",
+  "sha256_source": "b32bd94e267a472e865020b1f7fefc4fd05b9dbcf742733d2442d53425e1908e",
+  "source_wav": "/workspace/repair_shop/sounds/rpl_jia.wav",
+  "ticket_id": "RW-2256-W2A",
+  "ts": "2026-12-05T16:47:53+00:00",
+  "use_case": "rehearsal"
+}

@@ -1,0 +1,150 @@
+{
+  "alias_of": null,
+  "alternatives": [
+    {
+      "compliant_outbound": true,
+      "eligibility": true,
+      "exhibition_allowed": false,
+      "feasible": true,
+      "material": "CuSn8 锡青铜",
+      "material_cert": "MAT-CUSN8-2026-07",
+      "part_serial": "RPL-A3-2026-07",
+      "reason": "需按已知材料核等效用途后才可出库交付",
+      "route": "requisition_replacement",
+      "sample": "sounds/rpl_jia.wav",
+      "ticket_kind": "replacement_outbound",
+      "use_scope": [
+        "rehearsal"
+      ]
+    }
+  ],
+  "authorization": {
+    "authorized_machining_cents": 24.0,
+    "bench_id": "GLK-REPAIR-2256",
+    "effective_cap_cents": 24.0,
+    "eligible_use_cases": [
+      "rehearsal"
+    ],
+    "replacement_eligible": true,
+    "supervisor": "修台管（加工授权人）"
+  },
+  "decision_reason": "旧条 GLK-A3-0001 的根音偏差仅 -1.75 音分，在授权加工量 ±24 与夹具 FX-VBLOCK-01 内，适合先办一张普通返工；合规替件保留为早排练并列备选",
+  "declared_name": "大三",
+  "deferred_work": [
+    "另一根 RPL-A3-2026-07 与本单的合响拍频对齐（其基音偏高约 12 音分）不在本轮单根加工内，须用剩余台位 ST-02 另行短样复测后再定返工",
+    "台位 ST-02（2 号台位（剩余，待乙复测））已预留给 GLK-YI-A3-02 复测"
+  ],
+  "measurement_evidence": {
+    "anomalies": [],
+    "decay_tau2_s": 1.2965,
+    "f0_cents_vs_target": -1.79,
+    "f0_hz": 219.7266,
+    "force_label": "",
+    "partials": [
+      {
+        "cents_vs_integer": 0.0,
+        "freq_hz": 219.7266,
+        "index": 1,
+        "ratio_to_f0": 1.0,
+        "tau2_s": 1.2965
+      },
+      {
+        "cents_vs_integer": 0.96,
+        "freq_hz": 439.6973,
+        "index": 2,
+        "ratio_to_f0": 2.00111,
+        "tau2_s": 1.2965
+      },
+      {
+        "cents_vs_integer": 1.28,
+        "freq_hz": 659.668,
+        "index": 3,
+        "ratio_to_f0": 3.00222,
+        "tau2_s": 1.2965
+      }
+    ],
+    "role": "original_bar_target",
+    "serial": "GLK-A3-0001",
+    "sr": 32000,
+    "wav": "/workspace/repair_shop/sounds/jia_std.wav",
+    "wav_sha256": "032122ba327a23f949a4cbc9a1f151ef32771e934f7b15cbc6f610c45ad11593"
+  },
+  "old_bar_path": {
+    "bar_serial": "GLK-A3-0001",
+    "beat_aligned_plan": {
+      "adjust_cents": -2.0,
+      "cap_cents": 24.0,
+      "coincidences": [
+        {
+          "beat_now_hz": 0.4883,
+          "beat_target_hz": 0.0,
+          "ratio": [
+            1,
+            1
+          ]
+        },
+        {
+          "beat_now_hz": 1.5869,
+          "beat_target_hz": 0.9,
+          "ratio": [
+            3,
+            2
+          ]
+        }
+      ],
+      "quota_cents": 2.0,
+      "residual_beat_error_hz": 0.1741,
+      "side": "a"
+    },
+    "cap_cents": 24.0,
+    "fixture": "FX-VBLOCK-01",
+    "measured_f0_hz": 219.7266,
+    "quota_cents": 1.75,
+    "requires_short_sample_retest": true,
+    "root_target_hz": 219.5,
+    "root_trim_cents_signed": -1.75,
+    "route": "machining_old_bar",
+    "sound": "/workspace/repair_shop/sounds/jia_std.wav",
+    "supports_use": [
+      "rehearsal",
+      "exhibition"
+    ],
+    "ticket_kind": "ordinary_rework",
+    "within_authorization": true
+  },
+  "order_id": "CS-2256-DA3-02",
+  "recommended_route": "machining_old_bar",
+  "replacement_path": {
+    "compliant_outbound": true,
+    "eligibility": true,
+    "exhibition_allowed": false,
+    "feasible": true,
+    "material": "CuSn8 锡青铜",
+    "material_cert": "MAT-CUSN8-2026-07",
+    "part_serial": "RPL-A3-2026-07",
+    "reason": "需按已知材料核等效用途后才可出库交付",
+    "route": "requisition_replacement",
+    "sample": "sounds/rpl_jia.wav",
+    "ticket_kind": "replacement_outbound",
+    "use_scope": [
+      "rehearsal"
+    ]
+  },
+  "station_plan": [
+    {
+      "assigned_bar": "GLK-A3-0001",
+      "id": "ST-01",
+      "name": "1 号台位（加工 + 短样复测）",
+      "reserved_for": null,
+      "status": "in_use"
+    },
+    {
+      "assigned_bar": null,
+      "id": "ST-02",
+      "name": "2 号台位（剩余，待乙复测）",
+      "reserved_for": "GLK-YI-A3-02",
+      "status": "available"
+    }
+  ],
+  "use_case": "rehearsal"
+}

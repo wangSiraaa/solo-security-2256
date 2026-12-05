@@ -1,0 +1,17 @@
+{
+  "order_id": "CS-2256-DA3-03",
+  "name": "A3大三·异名同拍频复核单",
+  "title": "新附测单：异名同拍频（与 CS-2256-DA3-02 同根音/同律/同拍频/同声）",
+  "received_from": "维修台复核口（新附）",
+  "chord": {"root": 57, "shape": "maj"},
+  "temperament": {"name": "equal", "reference_midi": 57, "reference_hz": 219.5},
+  "sounds": {
+    "a": "../repair_shop/sounds/jia_std.wav",
+    "b": "../repair_shop/sounds/rpl_jia.wav"
+  },
+  "serials": {"a": "GLK-A3-0001", "b": "RPL-A3-2026-07"},
+  "beat_targets": {"maj": {"1:1": 0.0, "3:2": 0.9}},
+  "use_case": "rehearsal",
+  "alias_of": "CS-2256-DA3-02",
+  "purpose": "名字不同但拍频目标与 DA3-02 完全相同；经正常维修入口查询真加工量或替件流转，应解析到同一实测结果，不被标签误导。"
+}

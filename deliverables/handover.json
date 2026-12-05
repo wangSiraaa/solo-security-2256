@@ -1,0 +1,173 @@
+{
+  "branch": "repair-dasan",
+  "date": "2026-12-05",
+  "deferred_retest": {
+    "bar_serial": "GLK-YI-A3-02",
+    "reason": [
+      "另一根 GLK-YI-A3-02 与本单的合响拍频对齐（其基音偏高约 12 音分）不在本轮单根加工内，须用剩余台位 ST-02 另行短样复测后再定返工",
+      "台位 ST-02（2 号台位（剩余，待乙复测））已预留给 GLK-YI-A3-02 复测"
+    ],
+    "station": "ST-02（剩余台位）",
+    "status": "待补/排期再测，本轮不出乙的返工单"
+  },
+  "executed_ordinary_rework": {
+    "actual_machining_amount_cents": 1.75,
+    "after_f0_hz": 219.4824,
+    "after_root_cents_vs_target": 0.14,
+    "applied_cents_signed": -1.75,
+    "authorized_cap_cents": 24.0,
+    "bar_serial": "GLK-A3-0001",
+    "beat_residual_with_partner_hz": 3.9856,
+    "before_f0_hz": 219.7266,
+    "decision": "交件：修正短样实测根音达标，原序号保留；标准力度复验合格，可承诺展览用途",
+    "evidence_file": "repair_shop/tickets/evidence/RW-2256-01_retest.json",
+    "exhibition_eligible_original_serial": true,
+    "input_sha256": "032122ba327a23f949a4cbc9a1f151ef32771e934f7b15cbc6f610c45ad11593",
+    "machined_sample": "/workspace/repair_shop/tickets/machined/GLK-A3-0001__RW-2256-01.wav",
+    "order_id": "CS-2256-DA3-01",
+    "output_sha256": "99f2f27f120c86ecfd02af30cef77988ec2d3b21adf18f2790c88efa258c0b36",
+    "reinspection_passed": true,
+    "root_retest_pass": true,
+    "route": "machining_old_bar",
+    "ticket_id": "RW-2256-01"
+  },
+  "final_disposition": "交件（甲 RW-2256-01 复验合格，排练+展览资格均有据）；乙留 ST-02 待再测（待补）；替条 RPL-A3-2026-07 核验为排练备选并留流转链；O3 异名同拍频单经维修入口解析到 O2 同一实测结果。",
+  "legacy_entry": "旧曲种 maj/min/aug/dim 仍可用 `python -m glock.cli workbench repair_shop/sounds/jia_std.wav repair_shop/sounds/yi.wav orders/legacy_temperament.json orders/legacy_chords.json repair_shop/legacy_entry` 复测（旧默认拍频目标 0）。",
+  "measurement_supporting_commitments": {
+    "exhibition": [
+      "仅 GLK-A3-0001 原序号条可承诺；标准力度短样复验合格且第二泛音力度异常复位",
+      "换力度样本第二泛音实测 +约51 音分（比 2.061）已记录为条件性观察，不作为永久缺陷",
+      "替条 RPL-A3-2026-07 为新序号，规则上排除展览用途"
+    ],
+    "rehearsal": [
+      "甲修正后实测 f0=219.48Hz，对 219.5 目标 +0.14 音分（≤3 音分容差）",
+      "甲与合规替条同规格对拍残余 0.17Hz（≤1.5Hz），替条等效核验通过",
+      "甲标准力度泛音列 1/2/3 号比整数倍偏差 ≤1.3 音分"
+    ]
+  },
+  "orders": [
+    {
+      "actual_settings": {
+        "beat_targets_actually_used": {
+          "1:1": 0.0,
+          "3:2": 0.0
+        },
+        "chord_root_midi": 57,
+        "chord_root_name": "A3",
+        "root_target_hz": 219.5,
+        "shape": "maj",
+        "temperament": {
+          "name": "meantone",
+          "reference_hz": 219.5,
+          "reference_midi": 57
+        },
+        "tone_names": [
+          "A3",
+          "C#4",
+          "E4"
+        ]
+      },
+      "name": "大三",
+      "order_id": "CS-2256-DA3-01",
+      "pair": [
+        "GLK-A3-0001",
+        "GLK-YI-A3-02"
+      ],
+      "role": "早排练课（甲/乙）；本轮普通返工对象"
+    },
+    {
+      "actual_settings": {
+        "beat_targets_actually_used": {
+          "1:1": 0.0,
+          "3:2": 0.9
+        },
+        "chord_root_midi": 57,
+        "chord_root_name": "A3",
+        "root_target_hz": 219.5,
+        "shape": "maj",
+        "temperament": {
+          "name": "equal",
+          "reference_hz": 219.5,
+          "reference_midi": 57
+        },
+        "tone_names": [
+          "A3",
+          "C#4",
+          "E4"
+        ]
+      },
+      "name": "大三",
+      "order_id": "CS-2256-DA3-02",
+      "pair": [
+        "GLK-A3-0001",
+        "RPL-A3-2026-07"
+      ],
+      "role": "同名第二单；替条材料等效核验"
+    },
+    {
+      "actual_settings": {
+        "beat_targets_actually_used": {
+          "1:1": 0.0,
+          "3:2": 0.9
+        },
+        "chord_root_midi": 57,
+        "chord_root_name": "A3",
+        "root_target_hz": 219.5,
+        "shape": "maj",
+        "temperament": {
+          "name": "equal",
+          "reference_hz": 219.5,
+          "reference_midi": 57
+        },
+        "tone_names": [
+          "A3",
+          "C#4",
+          "E4"
+        ]
+      },
+      "alias_of": "CS-2256-DA3-02",
+      "name": "A3大三·异名同拍频复核单",
+      "order_id": "CS-2256-DA3-03",
+      "pair": [
+        "GLK-A3-0001",
+        "RPL-A3-2026-07"
+      ],
+      "role": "新附异名同拍频单；维修入口解析到 O2 同一结果"
+    }
+  ],
+  "replacement_candidate": {
+    "decision": "等效用途核验通过：可作早排练替件交付候选；因无原序号 GLK-A3-0001，不得用于日后展览承诺",
+    "delivery_rule": "替条仅作早排练并列备选/备用；不凭同根音与甲同时批准为两件交件；展览只认 GLK-A3-0001 原序号且复验合格的甲",
+    "equivalent_for": [
+      "rehearsal"
+    ],
+    "equivalent_use": true,
+    "flow_chain": [
+      "inbound_inspected",
+      "candidate_listed",
+      "equivalence_checked",
+      "standby_reserved_rehearsal"
+    ],
+    "harmonic_series_ok": true,
+    "material": "CuSn8 锡青铜",
+    "material_cert": "MAT-CUSN8-2026-07",
+    "root_delta_cents": 2.07,
+    "serial": "RPL-A3-2026-07",
+    "verdict_residual_hz": 0.1740060886399196
+  },
+  "reversible_decisions": [
+    "工作台音分微调/重定参考音：不改材料，可随时回到原设置",
+    "修正短样（移频生成）与原录音分离保存：弃用修正样即回头，原序号证据不变",
+    "敲击力度恢复标准档（72）：第二泛音偏移是力度条件现象，标准力度短样复测已复位",
+    "夹具/台位排程与替件领取资格开关：管理量可改",
+    "实体研磨去料与替件出库流转为不可逆/留痕事件，按授权台账执行"
+  ],
+  "title": "大三同名测单·两根琴条返工交件",
+  "whatif_invariants": {
+    "movable_cap_or_eligibility_changes_completable_rework": true,
+    "note": "原测音 WAV 与 SHA-256 在全部情景中保持不变；改变的只是可执行路径。",
+    "restored_target_measurement_unchanged": true,
+    "target_only_change_yields_different_feasible_correction": true
+  },
+  "worktree_preserving_start": "/workspace/.worktrees/initial @ c1c8d90 (detached)"
+}

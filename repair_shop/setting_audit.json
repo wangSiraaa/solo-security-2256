@@ -1,0 +1,63 @@
+{
+  "kind": "setting_audit",
+  "note": "两份测单标签都写“大三”；报告实际取用的是结构化根音/音律/拍频目标，name 字段不参与任何计算。O3 异名同拍频与 O2 取用设置逐值相同。",
+  "orders": [
+    {
+      "alias_of": null,
+      "beat_targets_actually_used": {
+        "1:1": 0.0,
+        "3:2": 0.0
+      },
+      "consumed_root": "A3(midi=57)",
+      "consumed_shape": "maj",
+      "consumed_temperament": {
+        "name": "meantone",
+        "reference_hz": 219.5,
+        "reference_midi": 57
+      },
+      "declared_name": "大三",
+      "order_id": "CS-2256-DA3-01",
+      "report_file": "repair_shop/reports/audit_CS-2256-DA3-01.json",
+      "root_target_hz": 219.5,
+      "use_case": "rehearsal"
+    },
+    {
+      "alias_of": null,
+      "beat_targets_actually_used": {
+        "1:1": 0.0,
+        "3:2": 0.9
+      },
+      "consumed_root": "A3(midi=57)",
+      "consumed_shape": "maj",
+      "consumed_temperament": {
+        "name": "equal",
+        "reference_hz": 219.5,
+        "reference_midi": 57
+      },
+      "declared_name": "大三",
+      "order_id": "CS-2256-DA3-02",
+      "report_file": "repair_shop/reports/audit_CS-2256-DA3-02.json",
+      "root_target_hz": 219.5,
+      "use_case": "rehearsal"
+    },
+    {
+      "alias_of": "CS-2256-DA3-02",
+      "beat_targets_actually_used": {
+        "1:1": 0.0,
+        "3:2": 0.9
+      },
+      "consumed_root": "A3(midi=57)",
+      "consumed_shape": "maj",
+      "consumed_temperament": {
+        "name": "equal",
+        "reference_hz": 219.5,
+        "reference_midi": 57
+      },
+      "declared_name": "A3大三·异名同拍频复核单",
+      "order_id": "CS-2256-DA3-03",
+      "report_file": "repair_shop/reports/audit_CS-2256-DA3-03.json",
+      "root_target_hz": 219.5,
+      "use_case": "rehearsal"
+    }
+  ]
+}

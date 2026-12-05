@@ -1,0 +1,173 @@
+{
+  "decision": "等效用途核验通过：可作早排练替件交付候选；因无原序号 GLK-A3-0001，不得用于日后展览承诺",
+  "equivalent_for": [
+    "rehearsal"
+  ],
+  "equivalent_use": true,
+  "harmonic_messages": [],
+  "harmonic_series_ok": true,
+  "material_check": {
+    "compliant_outbound": true,
+    "matches_order_root": true,
+    "material": "CuSn8 锡青铜",
+    "material_cert": "MAT-CUSN8-2026-07",
+    "midi": 57,
+    "nominal_hz": 219.5
+  },
+  "not_equivalent_for": [
+    "exhibition_original_serial"
+  ],
+  "old_bar_evidence": {
+    "anomalies": [],
+    "decay_tau2_s": 1.2965,
+    "f0_cents_vs_target": -1.79,
+    "f0_hz": 219.7266,
+    "force_label": "",
+    "partials": [
+      {
+        "cents_vs_integer": 0.0,
+        "freq_hz": 219.7266,
+        "index": 1,
+        "ratio_to_f0": 1.0,
+        "tau2_s": 1.2965
+      },
+      {
+        "cents_vs_integer": 0.96,
+        "freq_hz": 439.6973,
+        "index": 2,
+        "ratio_to_f0": 2.00111,
+        "tau2_s": 1.2965
+      },
+      {
+        "cents_vs_integer": 1.28,
+        "freq_hz": 659.668,
+        "index": 3,
+        "ratio_to_f0": 3.00222,
+        "tau2_s": 1.2965
+      }
+    ],
+    "role": "original_old_bar",
+    "serial": "GLK-A3-0001",
+    "sr": 32000,
+    "wav": "/workspace/repair_shop/sounds/jia_std.wav",
+    "wav_sha256": "032122ba327a23f949a4cbc9a1f151ef32771e934f7b15cbc6f610c45ad11593"
+  },
+  "part": {
+    "compliant_outbound": true,
+    "material": "CuSn8 锡青铜",
+    "material_cert": "MAT-CUSN8-2026-07",
+    "midi": 57,
+    "name": "合规替条 A3（CuSn8 锡青铜，同规格）",
+    "nominal_hz": 219.5,
+    "note": "按甲条已知泛音规格同模板制造；出厂标准力度层渲染短样，带材料与出库合规单证。",
+    "ratio_template": {
+      "1": 1.0,
+      "2": 2.0,
+      "3": 3.0,
+      "4": 4.0
+    },
+    "sample": "sounds/rpl_jia.wav",
+    "serial": "RPL-A3-2026-07"
+  },
+  "replacement_evidence": {
+    "anomalies": [],
+    "decay_tau2_s": 1.045,
+    "f0_cents_vs_target": 2.07,
+    "f0_hz": 219.2383,
+    "force_label": "factory_standard_96",
+    "partials": [
+      {
+        "cents_vs_integer": 0.0,
+        "freq_hz": 219.2383,
+        "index": 1,
+        "ratio_to_f0": 1.0,
+        "tau2_s": 1.045
+      },
+      {
+        "cents_vs_integer": 0.96,
+        "freq_hz": 438.7207,
+        "index": 2,
+        "ratio_to_f0": 2.00111,
+        "tau2_s": 1.045
+      },
+      {
+        "cents_vs_integer": 1.28,
+        "freq_hz": 658.2031,
+        "index": 3,
+        "ratio_to_f0": 3.00223,
+        "tau2_s": 1.045
+      }
+    ],
+    "role": "replacement_candidate",
+    "serial": "RPL-A3-2026-07",
+    "sr": 32000,
+    "wav": "/workspace/repair_shop/sounds/rpl_jia.wav",
+    "wav_sha256": "b32bd94e267a472e865020b1f7fefc4fd05b9dbcf742733d2442d53425e1908e"
+  },
+  "root_delta_cents": 2.07,
+  "serial": "RPL-A3-2026-07",
+  "template_indices_designed": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "template_indices_measured": [
+    1,
+    2,
+    3
+  ],
+  "template_indices_not_peak_assigned": [
+    4
+  ],
+  "workbench_verdict": {
+    "achievable": true,
+    "chord": {
+      "root": 57,
+      "root_name": "A3",
+      "shape": "maj",
+      "tone_names": [
+        "A3",
+        "C#4",
+        "E4"
+      ],
+      "tones": [
+        57,
+        61,
+        64
+      ]
+    },
+    "coincidences": [
+      {
+        "bar_a_partial": 1,
+        "bar_b_partial": 1,
+        "beat_now_hz": 0.48828125,
+        "beat_target_hz": 0.0,
+        "error_hz": 0.48828125,
+        "ratio": [
+          1,
+          1
+        ]
+      },
+      {
+        "bar_a_partial": 3,
+        "bar_b_partial": 2,
+        "beat_now_hz": 1.5869140625,
+        "beat_target_hz": 0.9,
+        "error_hz": 0.6869140625,
+        "ratio": [
+          3,
+          2
+        ]
+      }
+    ],
+    "notes": [],
+    "residual_beat_error_hz": 0.1740060886399196,
+    "tune_a_cents": 13.5,
+    "tune_b_cents": 15.5,
+    "which_to_retune": [
+      "GLK-A3-0001",
+      "RPL-A3-2026-07"
+    ]
+  }
+}

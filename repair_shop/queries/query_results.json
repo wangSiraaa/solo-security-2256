@@ -1,0 +1,522 @@
+{
+  "query_flow_order_O2": {
+    "chain": [
+      "equivalence_checked",
+      "standby_reserved_rehearsal"
+    ],
+    "events": [
+      {
+        "equivalent_for": [
+          "rehearsal"
+        ],
+        "equivalent_use": true,
+        "event": "equivalence_checked",
+        "material": "CuSn8 锡青铜",
+        "order_id": "CS-2256-DA3-02",
+        "out_file": "/workspace/repair_shop/evaluations/equivalence_RPL-A3-2026-07.json",
+        "serial": "RPL-A3-2026-07",
+        "ts": "2026-12-05T16:47:49+00:00"
+      },
+      {
+        "decision": "等效核验通过，列为早排练并列备用；本回合不与甲同时批准为两件交件",
+        "event": "standby_reserved_rehearsal",
+        "exhibition_allowed": false,
+        "order_id": "CS-2256-DA3-02",
+        "part_serial": "RPL-A3-2026-07",
+        "serial": "RPL-A3-2026-07",
+        "ts": "2026-12-05T16:47:49+00:00"
+      }
+    ],
+    "order_id": "CS-2256-DA3-02",
+    "query": "parts_flow",
+    "serial": null
+  },
+  "query_flow_serial_RPL": {
+    "chain": [
+      "inbound_inspected",
+      "candidate_listed",
+      "equivalence_checked",
+      "standby_reserved_rehearsal"
+    ],
+    "events": [
+      {
+        "compliant_outbound": true,
+        "event": "inbound_inspected",
+        "material": "CuSn8 锡青铜",
+        "material_cert": "MAT-CUSN8-2026-07",
+        "note": "批次入库复验：材料单证、尺寸、A3 基频抽检合格，登记为合规出库候选",
+        "part_serial": "RPL-A3-2026-07",
+        "serial": "RPL-A3-2026-07",
+        "ts": "2026-11-28T09:12:00+08:00"
+      },
+      {
+        "eligible_use_cases": [
+          "rehearsal"
+        ],
+        "event": "candidate_listed",
+        "material": "CuSn8 锡青铜",
+        "max_issue": 1,
+        "note": "修台管授权可领替件目录：早排练两种物品皆可时可领；展览不适用",
+        "part_serial": "RPL-A3-2026-07",
+        "serial": "RPL-A3-2026-07",
+        "ts": "2026-12-01T10:30:00+08:00"
+      },
+      {
+        "equivalent_for": [
+          "rehearsal"
+        ],
+        "equivalent_use": true,
+        "event": "equivalence_checked",
+        "material": "CuSn8 锡青铜",
+        "order_id": "CS-2256-DA3-02",
+        "out_file": "/workspace/repair_shop/evaluations/equivalence_RPL-A3-2026-07.json",
+        "serial": "RPL-A3-2026-07",
+        "ts": "2026-12-05T16:47:49+00:00"
+      },
+      {
+        "decision": "等效核验通过，列为早排练并列备用；本回合不与甲同时批准为两件交件",
+        "event": "standby_reserved_rehearsal",
+        "exhibition_allowed": false,
+        "order_id": "CS-2256-DA3-02",
+        "part_serial": "RPL-A3-2026-07",
+        "serial": "RPL-A3-2026-07",
+        "ts": "2026-12-05T16:47:49+00:00"
+      }
+    ],
+    "order_id": null,
+    "query": "parts_flow",
+    "serial": "RPL-A3-2026-07"
+  },
+  "query_machining_O1": {
+    "latest": {
+      "actual_machining_amount_cents": 1.75,
+      "applied_cents_signed": -1.75,
+      "authorized_cap_cents": 24.0,
+      "bar_serial": "GLK-A3-0001",
+      "decision": "交件：修正短样实测根音达标，原序号保留；标准力度复验合格，可承诺展览用途",
+      "declared_name": "大三",
+      "event": "machining_executed",
+      "input_sha256": "032122ba327a23f949a4cbc9a1f151ef32771e934f7b15cbc6f610c45ad11593",
+      "measurement_verified": true,
+      "order_id": "CS-2256-DA3-01",
+      "output_sha256": "99f2f27f120c86ecfd02af30cef77988ec2d3b21adf18f2790c88efa258c0b36",
+      "output_wav": "/workspace/repair_shop/tickets/machined/GLK-A3-0001__RW-2256-01.wav",
+      "residual_beat_error_hz": 3.985553641922487,
+      "root_retest_pass": true,
+      "ticket_id": "RW-2256-01",
+      "ts": "2026-12-05T16:47:47+00:00"
+    },
+    "order_id": "CS-2256-DA3-01",
+    "query": "machining",
+    "records": [
+      {
+        "actual_machining_amount_cents": 1.75,
+        "applied_cents_signed": -1.75,
+        "authorized_cap_cents": 24.0,
+        "bar_serial": "GLK-A3-0001",
+        "decision": "交件：修正短样实测根音达标，原序号保留；标准力度复验合格，可承诺展览用途",
+        "declared_name": "大三",
+        "event": "machining_executed",
+        "input_sha256": "032122ba327a23f949a4cbc9a1f151ef32771e934f7b15cbc6f610c45ad11593",
+        "measurement_verified": true,
+        "order_id": "CS-2256-DA3-01",
+        "output_sha256": "99f2f27f120c86ecfd02af30cef77988ec2d3b21adf18f2790c88efa258c0b36",
+        "output_wav": "/workspace/repair_shop/tickets/machined/GLK-A3-0001__RW-2256-01.wav",
+        "residual_beat_error_hz": 3.985553641922487,
+        "root_retest_pass": true,
+        "ticket_id": "RW-2256-01",
+        "ts": "2026-12-05T16:47:47+00:00"
+      }
+    ],
+    "serial": null,
+    "total_actual_machining_cents": 1.75
+  },
+  "query_machining_serial_JIA": {
+    "latest": {
+      "actual_machining_amount_cents": 1.75,
+      "applied_cents_signed": -1.75,
+      "authorized_cap_cents": 24.0,
+      "bar_serial": "GLK-A3-0001",
+      "decision": "交件：修正短样实测根音达标，原序号保留；标准力度复验合格，可承诺展览用途",
+      "declared_name": "大三",
+      "event": "machining_executed",
+      "input_sha256": "032122ba327a23f949a4cbc9a1f151ef32771e934f7b15cbc6f610c45ad11593",
+      "measurement_verified": true,
+      "order_id": "CS-2256-DA3-01",
+      "output_sha256": "99f2f27f120c86ecfd02af30cef77988ec2d3b21adf18f2790c88efa258c0b36",
+      "output_wav": "/workspace/repair_shop/tickets/machined/GLK-A3-0001__RW-2256-01.wav",
+      "residual_beat_error_hz": 3.985553641922487,
+      "root_retest_pass": true,
+      "ticket_id": "RW-2256-01",
+      "ts": "2026-12-05T16:47:47+00:00"
+    },
+    "order_id": null,
+    "query": "machining",
+    "records": [
+      {
+        "actual_machining_amount_cents": 1.75,
+        "applied_cents_signed": -1.75,
+        "authorized_cap_cents": 24.0,
+        "bar_serial": "GLK-A3-0001",
+        "decision": "交件：修正短样实测根音达标，原序号保留；标准力度复验合格，可承诺展览用途",
+        "declared_name": "大三",
+        "event": "machining_executed",
+        "input_sha256": "032122ba327a23f949a4cbc9a1f151ef32771e934f7b15cbc6f610c45ad11593",
+        "measurement_verified": true,
+        "order_id": "CS-2256-DA3-01",
+        "output_sha256": "99f2f27f120c86ecfd02af30cef77988ec2d3b21adf18f2790c88efa258c0b36",
+        "output_wav": "/workspace/repair_shop/tickets/machined/GLK-A3-0001__RW-2256-01.wav",
+        "residual_beat_error_hz": 3.985553641922487,
+        "root_retest_pass": true,
+        "ticket_id": "RW-2256-01",
+        "ts": "2026-12-05T16:47:47+00:00"
+      }
+    ],
+    "serial": "GLK-A3-0001",
+    "total_actual_machining_cents": 1.75
+  },
+  "query_order_alias_O3": {
+    "alias": {
+      "alias_of": "CS-2256-DA3-02",
+      "label_differs_only": true,
+      "same_root_temperament_beat_sounds": true
+    },
+    "audit_consumed": {
+      "beat_targets_actually_used": {
+        "1:1": 0.0,
+        "3:2": 0.9
+      },
+      "chord_root_midi": 57,
+      "chord_root_name": "A3",
+      "root_target_hz": 219.5,
+      "shape": "maj",
+      "temperament": {
+        "name": "equal",
+        "reference_hz": 219.5,
+        "reference_midi": 57
+      },
+      "tone_names": [
+        "A3",
+        "C#4",
+        "E4"
+      ]
+    },
+    "entry": "glock.repair.query_order_entry",
+    "flow_query": {
+      "chain": [
+        "inbound_inspected",
+        "candidate_listed",
+        "equivalence_checked",
+        "standby_reserved_rehearsal"
+      ],
+      "events": 4,
+      "records": [
+        {
+          "compliant_outbound": true,
+          "event": "inbound_inspected",
+          "material": "CuSn8 锡青铜",
+          "material_cert": "MAT-CUSN8-2026-07",
+          "note": "批次入库复验：材料单证、尺寸、A3 基频抽检合格，登记为合规出库候选",
+          "part_serial": "RPL-A3-2026-07",
+          "serial": "RPL-A3-2026-07",
+          "ts": "2026-11-28T09:12:00+08:00"
+        },
+        {
+          "eligible_use_cases": [
+            "rehearsal"
+          ],
+          "event": "candidate_listed",
+          "material": "CuSn8 锡青铜",
+          "max_issue": 1,
+          "note": "修台管授权可领替件目录：早排练两种物品皆可时可领；展览不适用",
+          "part_serial": "RPL-A3-2026-07",
+          "serial": "RPL-A3-2026-07",
+          "ts": "2026-12-01T10:30:00+08:00"
+        },
+        {
+          "equivalent_for": [
+            "rehearsal"
+          ],
+          "equivalent_use": true,
+          "event": "equivalence_checked",
+          "material": "CuSn8 锡青铜",
+          "order_id": "CS-2256-DA3-02",
+          "out_file": "/workspace/repair_shop/evaluations/equivalence_RPL-A3-2026-07.json",
+          "serial": "RPL-A3-2026-07",
+          "ts": "2026-12-05T16:47:49+00:00"
+        },
+        {
+          "decision": "等效核验通过，列为早排练并列备用；本回合不与甲同时批准为两件交件",
+          "event": "standby_reserved_rehearsal",
+          "exhibition_allowed": false,
+          "order_id": "CS-2256-DA3-02",
+          "part_serial": "RPL-A3-2026-07",
+          "serial": "RPL-A3-2026-07",
+          "ts": "2026-12-05T16:47:49+00:00"
+        }
+      ],
+      "scope_order_ids": [
+        "CS-2256-DA3-02",
+        "CS-2256-DA3-03"
+      ],
+      "scope_serials": [
+        "GLK-A3-0001",
+        "RPL-A3-2026-07"
+      ]
+    },
+    "legacy_default": false,
+    "machining_query": {
+      "latest": {
+        "actual_machining_amount_cents": 1.75,
+        "applied_cents_signed": -1.75,
+        "authorized_cap_cents": 24.0,
+        "bar_serial": "GLK-A3-0001",
+        "decision": "交件：修正短样实测根音达标，原序号保留；标准力度复验合格，可承诺展览用途",
+        "declared_name": "大三",
+        "event": "machining_executed",
+        "input_sha256": "032122ba327a23f949a4cbc9a1f151ef32771e934f7b15cbc6f610c45ad11593",
+        "measurement_verified": true,
+        "order_id": "CS-2256-DA3-01",
+        "output_sha256": "99f2f27f120c86ecfd02af30cef77988ec2d3b21adf18f2790c88efa258c0b36",
+        "output_wav": "/workspace/repair_shop/tickets/machined/GLK-A3-0001__RW-2256-01.wav",
+        "residual_beat_error_hz": 3.985553641922487,
+        "root_retest_pass": true,
+        "ticket_id": "RW-2256-01",
+        "ts": "2026-12-05T16:47:47+00:00"
+      },
+      "records": 1,
+      "scope_order_ids": [
+        "CS-2256-DA3-02",
+        "CS-2256-DA3-03"
+      ],
+      "scope_serials": [
+        "GLK-A3-0001",
+        "RPL-A3-2026-07"
+      ],
+      "tickets": [
+        "RW-2256-01"
+      ],
+      "total_actual_machining_cents": 1.75
+    },
+    "plan_old_bar": {
+      "bar_serial": "GLK-A3-0001",
+      "beat_aligned_plan": {
+        "adjust_cents": -2.0,
+        "cap_cents": 24.0,
+        "coincidences": [
+          {
+            "beat_now_hz": 0.4883,
+            "beat_target_hz": 0.0,
+            "ratio": [
+              1,
+              1
+            ]
+          },
+          {
+            "beat_now_hz": 1.5869,
+            "beat_target_hz": 0.9,
+            "ratio": [
+              3,
+              2
+            ]
+          }
+        ],
+        "quota_cents": 2.0,
+        "residual_beat_error_hz": 0.1741,
+        "side": "a"
+      },
+      "cap_cents": 24.0,
+      "fixture": "FX-VBLOCK-01",
+      "measured_f0_hz": 219.7266,
+      "quota_cents": 1.75,
+      "requires_short_sample_retest": true,
+      "root_target_hz": 219.5,
+      "root_trim_cents_signed": -1.75,
+      "route": "machining_old_bar",
+      "sound": "/workspace/repair_shop/sounds/jia_std.wav",
+      "supports_use": [
+        "rehearsal",
+        "exhibition"
+      ],
+      "ticket_kind": "ordinary_rework",
+      "within_authorization": true
+    },
+    "recommended_route": "machining_old_bar",
+    "resolved_name": "A3大三·异名同拍频复核单",
+    "resolved_order_id": "CS-2256-DA3-03"
+  },
+  "query_order_by_alias_name": {
+    "alias": {
+      "alias_of": "CS-2256-DA3-02",
+      "label_differs_only": true,
+      "same_root_temperament_beat_sounds": true
+    },
+    "audit_consumed": {
+      "beat_targets_actually_used": {
+        "1:1": 0.0,
+        "3:2": 0.9
+      },
+      "chord_root_midi": 57,
+      "chord_root_name": "A3",
+      "root_target_hz": 219.5,
+      "shape": "maj",
+      "temperament": {
+        "name": "equal",
+        "reference_hz": 219.5,
+        "reference_midi": 57
+      },
+      "tone_names": [
+        "A3",
+        "C#4",
+        "E4"
+      ]
+    },
+    "entry": "glock.repair.query_order_entry",
+    "flow_query": {
+      "chain": [
+        "inbound_inspected",
+        "candidate_listed",
+        "equivalence_checked",
+        "standby_reserved_rehearsal"
+      ],
+      "events": 4,
+      "records": [
+        {
+          "compliant_outbound": true,
+          "event": "inbound_inspected",
+          "material": "CuSn8 锡青铜",
+          "material_cert": "MAT-CUSN8-2026-07",
+          "note": "批次入库复验：材料单证、尺寸、A3 基频抽检合格，登记为合规出库候选",
+          "part_serial": "RPL-A3-2026-07",
+          "serial": "RPL-A3-2026-07",
+          "ts": "2026-11-28T09:12:00+08:00"
+        },
+        {
+          "eligible_use_cases": [
+            "rehearsal"
+          ],
+          "event": "candidate_listed",
+          "material": "CuSn8 锡青铜",
+          "max_issue": 1,
+          "note": "修台管授权可领替件目录：早排练两种物品皆可时可领；展览不适用",
+          "part_serial": "RPL-A3-2026-07",
+          "serial": "RPL-A3-2026-07",
+          "ts": "2026-12-01T10:30:00+08:00"
+        },
+        {
+          "equivalent_for": [
+            "rehearsal"
+          ],
+          "equivalent_use": true,
+          "event": "equivalence_checked",
+          "material": "CuSn8 锡青铜",
+          "order_id": "CS-2256-DA3-02",
+          "out_file": "/workspace/repair_shop/evaluations/equivalence_RPL-A3-2026-07.json",
+          "serial": "RPL-A3-2026-07",
+          "ts": "2026-12-05T16:47:49+00:00"
+        },
+        {
+          "decision": "等效核验通过，列为早排练并列备用；本回合不与甲同时批准为两件交件",
+          "event": "standby_reserved_rehearsal",
+          "exhibition_allowed": false,
+          "order_id": "CS-2256-DA3-02",
+          "part_serial": "RPL-A3-2026-07",
+          "serial": "RPL-A3-2026-07",
+          "ts": "2026-12-05T16:47:49+00:00"
+        }
+      ],
+      "scope_order_ids": [
+        "CS-2256-DA3-02",
+        "CS-2256-DA3-03"
+      ],
+      "scope_serials": [
+        "GLK-A3-0001",
+        "RPL-A3-2026-07"
+      ]
+    },
+    "legacy_default": false,
+    "machining_query": {
+      "latest": {
+        "actual_machining_amount_cents": 1.75,
+        "applied_cents_signed": -1.75,
+        "authorized_cap_cents": 24.0,
+        "bar_serial": "GLK-A3-0001",
+        "decision": "交件：修正短样实测根音达标，原序号保留；标准力度复验合格，可承诺展览用途",
+        "declared_name": "大三",
+        "event": "machining_executed",
+        "input_sha256": "032122ba327a23f949a4cbc9a1f151ef32771e934f7b15cbc6f610c45ad11593",
+        "measurement_verified": true,
+        "order_id": "CS-2256-DA3-01",
+        "output_sha256": "99f2f27f120c86ecfd02af30cef77988ec2d3b21adf18f2790c88efa258c0b36",
+        "output_wav": "/workspace/repair_shop/tickets/machined/GLK-A3-0001__RW-2256-01.wav",
+        "residual_beat_error_hz": 3.985553641922487,
+        "root_retest_pass": true,
+        "ticket_id": "RW-2256-01",
+        "ts": "2026-12-05T16:47:47+00:00"
+      },
+      "records": 1,
+      "scope_order_ids": [
+        "CS-2256-DA3-02",
+        "CS-2256-DA3-03"
+      ],
+      "scope_serials": [
+        "GLK-A3-0001",
+        "RPL-A3-2026-07"
+      ],
+      "tickets": [
+        "RW-2256-01"
+      ],
+      "total_actual_machining_cents": 1.75
+    },
+    "plan_old_bar": {
+      "bar_serial": "GLK-A3-0001",
+      "beat_aligned_plan": {
+        "adjust_cents": -2.0,
+        "cap_cents": 24.0,
+        "coincidences": [
+          {
+            "beat_now_hz": 0.4883,
+            "beat_target_hz": 0.0,
+            "ratio": [
+              1,
+              1
+            ]
+          },
+          {
+            "beat_now_hz": 1.5869,
+            "beat_target_hz": 0.9,
+            "ratio": [
+              3,
+              2
+            ]
+          }
+        ],
+        "quota_cents": 2.0,
+        "residual_beat_error_hz": 0.1741,
+        "side": "a"
+      },
+      "cap_cents": 24.0,
+      "fixture": "FX-VBLOCK-01",
+      "measured_f0_hz": 219.7266,
+      "quota_cents": 1.75,
+      "requires_short_sample_retest": true,
+      "root_target_hz": 219.5,
+      "root_trim_cents_signed": -1.75,
+      "route": "machining_old_bar",
+      "sound": "/workspace/repair_shop/sounds/jia_std.wav",
+      "supports_use": [
+        "rehearsal",
+        "exhibition"
+      ],
+      "ticket_kind": "ordinary_rework",
+      "within_authorization": true
+    },
+    "recommended_route": "machining_old_bar",
+    "resolved_name": "A3大三·异名同拍频复核单",
+    "resolved_order_id": "CS-2256-DA3-03"
+  },
+  "same_name_ambiguity": {
+    "ambiguous_name_query": "correctly_rejected",
+    "message": "测单名 '大三' 对应多份测单 ['CS-2256-DA3-01', 'CS-2256-DA3-02']：标签不足以定单，请用 order_id 查询，或用异名同拍频复核单（alias_of）解析"
+  }
+}

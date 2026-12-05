@@ -1,0 +1,269 @@
+{
+  "bar_a": {
+    "f0": 219.7265625,
+    "partials": [
+      {
+        "freq": 219.7265625,
+        "index": 1,
+        "tau": 1.296503972646902
+      },
+      {
+        "freq": 439.697265625,
+        "index": 2,
+        "tau": 1.296503972646902
+      },
+      {
+        "freq": 659.66796875,
+        "index": 3,
+        "tau": 1.296503972646902
+      }
+    ]
+  },
+  "bar_b": {
+    "f0": 221.19140625,
+    "partials": [
+      {
+        "freq": 221.19140625,
+        "index": 1,
+        "tau": 0.748027538508367
+      },
+      {
+        "freq": 443.359375,
+        "index": 2,
+        "tau": 0.748027538508367
+      },
+      {
+        "freq": 664.306640625,
+        "index": 3,
+        "tau": 0.748027538508367
+      }
+    ]
+  },
+  "comparison": {
+    "decay": {
+      "tau1_a": 0.20001687606595844,
+      "tau1_b": 0.10340677755001774,
+      "tau2_a": 1.296503972646902,
+      "tau2_b": 0.748027538508367
+    },
+    "f0_a": 219.7265625,
+    "f0_b": 221.19140625,
+    "f0_delta_cents": 11.503258595037519,
+    "partials": [
+      {
+        "amp_ratio": 0.45574518971516037,
+        "delta_cents": 11.503258595037519,
+        "freq_a": 219.7265625,
+        "freq_b": 221.19140625,
+        "index": 1
+      },
+      {
+        "amp_ratio": 0.7058546336245336,
+        "delta_cents": 14.359225661566768,
+        "freq_a": 439.697265625,
+        "freq_b": 443.359375,
+        "index": 2
+      },
+      {
+        "amp_ratio": 0.7321222460921613,
+        "delta_cents": 12.131138308793014,
+        "freq_a": 659.66796875,
+        "freq_b": 664.306640625,
+        "index": 3
+      }
+    ]
+  },
+  "temperament": {
+    "name": "meantone",
+    "reference_hz": 219.5,
+    "reference_midi": 57
+  },
+  "verdicts": [
+    {
+      "achievable": true,
+      "chord": {
+        "root": 57,
+        "root_name": "A3",
+        "shape": "maj",
+        "tone_names": [
+          "A3",
+          "C#4",
+          "E4"
+        ],
+        "tones": [
+          57,
+          61,
+          64
+        ]
+      },
+      "coincidences": [
+        {
+          "bar_a_partial": 1,
+          "bar_b_partial": 1,
+          "beat_now_hz": 1.46484375,
+          "beat_target_hz": 0.0,
+          "error_hz": 1.46484375,
+          "ratio": [
+            1,
+            1
+          ]
+        },
+        {
+          "bar_a_partial": 3,
+          "bar_b_partial": 2,
+          "beat_now_hz": 5.37109375,
+          "beat_target_hz": 0.0,
+          "error_hz": 5.37109375,
+          "ratio": [
+            3,
+            2
+          ]
+        }
+      ],
+      "notes": [
+        "所需微调达到机械极限，建议回厂重调或换条"
+      ],
+      "residual_beat_error_hz": 0.22081246355995618,
+      "tune_a_cents": -26.0,
+      "tune_b_cents": -40.0,
+      "which_to_retune": [
+        "bar_A",
+        "bar_B"
+      ]
+    },
+    {
+      "achievable": true,
+      "chord": {
+        "root": 57,
+        "root_name": "A3",
+        "shape": "min",
+        "tone_names": [
+          "A3",
+          "C4",
+          "E4"
+        ],
+        "tones": [
+          57,
+          60,
+          64
+        ]
+      },
+      "coincidences": [
+        {
+          "bar_a_partial": 1,
+          "bar_b_partial": 1,
+          "beat_now_hz": 1.46484375,
+          "beat_target_hz": 0.0,
+          "error_hz": 1.46484375,
+          "ratio": [
+            1,
+            1
+          ]
+        },
+        {
+          "bar_a_partial": 3,
+          "bar_b_partial": 2,
+          "beat_now_hz": 5.37109375,
+          "beat_target_hz": 0.0,
+          "error_hz": 5.37109375,
+          "ratio": [
+            3,
+            2
+          ]
+        }
+      ],
+      "notes": [
+        "所需微调达到机械极限，建议回厂重调或换条"
+      ],
+      "residual_beat_error_hz": 0.22081246355995618,
+      "tune_a_cents": -26.0,
+      "tune_b_cents": -40.0,
+      "which_to_retune": [
+        "bar_A",
+        "bar_B"
+      ]
+    },
+    {
+      "achievable": true,
+      "chord": {
+        "root": 57,
+        "root_name": "A3",
+        "shape": "aug",
+        "tone_names": [
+          "A3",
+          "C#4",
+          "F4"
+        ],
+        "tones": [
+          57,
+          61,
+          65
+        ]
+      },
+      "coincidences": [
+        {
+          "bar_a_partial": 1,
+          "bar_b_partial": 1,
+          "beat_now_hz": 1.46484375,
+          "beat_target_hz": 0.0,
+          "error_hz": 1.46484375,
+          "ratio": [
+            1,
+            1
+          ]
+        }
+      ],
+      "notes": [
+        "所需微调达到机械极限，建议回厂重调或换条"
+      ],
+      "residual_beat_error_hz": 0.0004068254510229963,
+      "tune_a_cents": -28.5,
+      "tune_b_cents": -40.0,
+      "which_to_retune": [
+        "bar_A",
+        "bar_B"
+      ]
+    },
+    {
+      "achievable": true,
+      "chord": {
+        "root": 57,
+        "root_name": "A3",
+        "shape": "dim",
+        "tone_names": [
+          "A3",
+          "C4",
+          "D#4"
+        ],
+        "tones": [
+          57,
+          60,
+          63
+        ]
+      },
+      "coincidences": [
+        {
+          "bar_a_partial": 1,
+          "bar_b_partial": 1,
+          "beat_now_hz": 1.46484375,
+          "beat_target_hz": 0.0,
+          "error_hz": 1.46484375,
+          "ratio": [
+            1,
+            1
+          ]
+        }
+      ],
+      "notes": [
+        "所需微调达到机械极限，建议回厂重调或换条"
+      ],
+      "residual_beat_error_hz": 0.0004068254510229963,
+      "tune_a_cents": -28.5,
+      "tune_b_cents": -40.0,
+      "which_to_retune": [
+        "bar_A",
+        "bar_B"
+      ]
+    }
+  ]
+}

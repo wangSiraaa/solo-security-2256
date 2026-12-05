@@ -1,0 +1,122 @@
+{
+  "baseline_sound_sha256": "032122ba327a23f949a4cbc9a1f151ef32771e934f7b15cbc6f610c45ad11593",
+  "invariants": {
+    "movable_cap_or_eligibility_changes_completable_rework": true,
+    "note": "原测音 WAV 与 SHA-256 在全部情景中保持不变；改变的只是可执行路径。",
+    "restored_target_measurement_unchanged": true,
+    "target_only_change_yields_different_feasible_correction": true
+  },
+  "scenarios": [
+    {
+      "beat_aligned_cents": 13.75,
+      "beat_residual_hz": 0.2177,
+      "changed_knob": "无（原测单目标 + 旧授权）",
+      "decision_reason": "旧条 GLK-A3-0001 的根音偏差仅 -1.75 音分，在授权加工量 ±24 与夹具 FX-VBLOCK-01 内，适合先办一张普通返工；合规替件保留为早排练并列备选",
+      "effective_cap_cents": 24.0,
+      "machining_within_cap": true,
+      "old_bar_quota_cents": 1.75,
+      "old_bar_trim_cents": -1.75,
+      "original_measurement_still_valid": true,
+      "recommended_route": "machining_old_bar",
+      "replacement_eligible": true,
+      "replacement_feasible": true,
+      "scenario": "W0-baseline",
+      "sound_sha256_unchanged": "032122ba327a23f949a4cbc9a1f151ef32771e934f7b15cbc6f610c45ad11593"
+    },
+    {
+      "beat_aligned_cents": 13.75,
+      "beat_residual_hz": 0.2177,
+      "changed_knob": "测单目标 temperament.reference_hz 219.5 -> 220.0（仅改目标）",
+      "decision_reason": "旧条 GLK-A3-0001 的根音偏差仅 +2.25 音分，在授权加工量 ±24 与夹具 FX-VBLOCK-01 内，适合先办一张普通返工；合规替件保留为早排练并列备选",
+      "effective_cap_cents": 24.0,
+      "machining_within_cap": true,
+      "old_bar_quota_cents": 2.25,
+      "old_bar_trim_cents": 2.25,
+      "original_measurement_still_valid": true,
+      "recommended_route": "machining_old_bar",
+      "replacement_eligible": true,
+      "replacement_feasible": true,
+      "scenario": "W1a-target-root-reference-changed",
+      "sound_sha256_unchanged": "032122ba327a23f949a4cbc9a1f151ef32771e934f7b15cbc6f610c45ad11593",
+      "target_root_hz": 220.0
+    },
+    {
+      "beat_aligned_cents": 9.0,
+      "beat_residual_hz": 0.2309,
+      "beat_targets": {
+        "maj": {
+          "1:1": 0.0,
+          "3:2": 2.0
+        }
+      },
+      "changed_knob": "测单拍频目标 3:2 0.0 -> 2.0 Hz（仅改目标）",
+      "decision_reason": "旧条 GLK-A3-0001 的根音偏差仅 -1.75 音分，在授权加工量 ±24 与夹具 FX-VBLOCK-01 内，适合先办一张普通返工；合规替件保留为早排练并列备选",
+      "effective_cap_cents": 24.0,
+      "machining_within_cap": true,
+      "old_bar_quota_cents": 1.75,
+      "old_bar_trim_cents": -1.75,
+      "original_measurement_still_valid": true,
+      "recommended_route": "machining_old_bar",
+      "replacement_eligible": true,
+      "replacement_feasible": true,
+      "scenario": "W1b-target-beat-changed",
+      "sound_sha256_unchanged": "032122ba327a23f949a4cbc9a1f151ef32771e934f7b15cbc6f610c45ad11593"
+    },
+    {
+      "beat_aligned_cents": 1.0,
+      "beat_residual_hz": 3.653,
+      "changed_knob": "目标恢复；仅改可动量 authorized cap 24 -> 1.0 音分",
+      "decision_reason": "旧条所需修整 1.75 音分超过当前可动加工量 ±1，改走合规替件 RPL-A3-2026-07 出库并按材料核等效",
+      "effective_cap_cents": 1.0,
+      "executed_alternative": {
+        "bytes_identical": true,
+        "event": "replacement_outbound",
+        "outbound_wav": "/workspace/repair_shop/whatif/runtime/requisition/outbound/RPL-A3-2026-07__RW-2256-W2A.wav",
+        "sha256_outbound": "b32bd94e267a472e865020b1f7fefc4fd05b9dbcf742733d2442d53425e1908e",
+        "sha256_source": "b32bd94e267a472e865020b1f7fefc4fd05b9dbcf742733d2442d53425e1908e",
+        "ticket_id": "RW-2256-W2A"
+      },
+      "machining_within_cap": false,
+      "old_bar_quota_cents": 1.75,
+      "old_bar_trim_cents": -1.75,
+      "original_measurement_still_valid": true,
+      "recommended_route": "requisition_replacement",
+      "replacement_eligible": true,
+      "replacement_feasible": true,
+      "scenario": "W2a-restore-target-cap-shrunk",
+      "sound_sha256_unchanged": "032122ba327a23f949a4cbc9a1f151ef32771e934f7b15cbc6f610c45ad11593"
+    },
+    {
+      "beat_aligned_cents": 13.75,
+      "beat_residual_hz": 0.2177,
+      "changed_knob": "目标与加工量恢复；仅改领取资格 replacement_eligible true -> false",
+      "decision_reason": "旧条 GLK-A3-0001 的根音偏差仅 -1.75 音分，在授权加工量 ±24 与夹具 FX-VBLOCK-01 内，适合先办一张普通返工；合规替件保留为早排练并列备选",
+      "effective_cap_cents": 24.0,
+      "machining_within_cap": true,
+      "old_bar_quota_cents": 1.75,
+      "old_bar_trim_cents": -1.75,
+      "original_measurement_still_valid": true,
+      "recommended_route": "machining_old_bar",
+      "replacement_eligible": false,
+      "replacement_feasible": false,
+      "scenario": "W2b-restore-target-eligibility-off",
+      "sound_sha256_unchanged": "032122ba327a23f949a4cbc9a1f151ef32771e934f7b15cbc6f610c45ad11593"
+    },
+    {
+      "beat_aligned_cents": 1.0,
+      "beat_residual_hz": 3.653,
+      "changed_knob": "目标恢复；cap=1.0 且领取资格关闭（两个可动条件同时收紧）",
+      "decision_reason": "旧条加工超出授权且替件领取资格/候选不成立：本单待补，相关台位工作留待再测",
+      "effective_cap_cents": 1.0,
+      "machining_within_cap": false,
+      "old_bar_quota_cents": 1.75,
+      "old_bar_trim_cents": -1.75,
+      "original_measurement_still_valid": true,
+      "recommended_route": "hold_pending",
+      "replacement_eligible": false,
+      "replacement_feasible": false,
+      "scenario": "W2c-cap-shrunk-and-eligibility-off",
+      "sound_sha256_unchanged": "032122ba327a23f949a4cbc9a1f151ef32771e934f7b15cbc6f610c45ad11593"
+    }
+  ]
+}
